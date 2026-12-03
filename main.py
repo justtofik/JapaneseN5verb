@@ -6,9 +6,6 @@ import random
 # Version: 2.0.0
 # ============================================================
 
-# VERB DATA
-# Format: Japanese, Reading, Meanings
-
 GROUP_1 = [
     ("会う", "あう", ["to meet"]),
     ("開く", "あく", ["to open"]),
